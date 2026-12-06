@@ -1,0 +1,108 @@
+# One service per line. Lines starting with # are ignored.
+Electrician
+HVAC contractor
+Roofing contractor
+General contractor
+Landscaper
+Lawn care service
+Tree service
+House cleaning service
+Pest control service
+Carpet cleaning service
+Pressure washing service
+Garage door supplier
+Fence contractor
+Flooring contractor
+Remodeler
+Painter
+Moving company
+Junk removal service
+Water damage restoration service
+Dentist
+Orthodontist
+Chiropractor
+Physical therapy clinic
+Med spa
+Veterinarian
+Auto repair shop
+Auto body shop
+Car detailing service
+Tire shop
+Towing service
+Real estate agent
+Insurance agency
+Tax preparation service
+Accountant
+Bookkeeping service
+Lawyer
+Personal injury attorney
+Immigration attorney
+Mortgage broker
+Hair salon
+Barber shop
+Nail salon
+Beauty salon
+Spa
+Massage therapist
+Eyelash salon
+Tattoo shop
+Gym
+Yoga studio
+Pilates studio
+Martial arts school
+Dance school
+Personal trainer
+Photographer
+Wedding planner
+Event venue
+Caterer
+Florist
+Gift shop
+Boutique
+Jewelry store
+Furniture store
+Pet groomer
+Pet supply store
+Restaurant
+Cafe
+Bakery
+Food truck
+Daycare center
+Preschool
+Tutoring service
+Music school
+Driving school
+Print shop
+Sign shop
+Cell phone repair service
+Computer repair service
+Appliance repair service
+Dry cleaner
+Tailor
+Interior designer
+Home inspector
+Solar energy contractor
+Property management company
+Self-storage facility
+Church
+Nonprofit organization
+Community center
+Thrift store
+Bookstore
+Antique store
+Art gallery
+Bike shop
+Craft store
+Hotel
+Bed & breakfast
+Vacation home rental
+Campground
+Travel agency
+Coworking space
+Marketing agency
+Web designer
+Internet marketing service
+Advertising agency
+Search engine optimization service
+Graphic designer
+Video production service

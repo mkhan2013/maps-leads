@@ -1,0 +1,3 @@
+# One case-insensitive substring per line; matching business names are excluded.
+locator
+placement
